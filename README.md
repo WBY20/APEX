@@ -109,6 +109,7 @@ ESM-C 600M checkpoint:
 export APEX_ACP_CHECKPOINT=/path/to/apex_acp.pt
 export APEX_TOX_CHECKPOINT=/path/to/apex_tox.pt
 export ESMC_CHECKPOINT=/path/to/esmc_600m_weights.pth
+```
 
 ## Python API
 
