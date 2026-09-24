@@ -49,8 +49,10 @@ installation.
 
 Model weights are not stored directly in this GitHub repository.
 
-- APEX-ACP checkpoint: **to be released** as `apex_acp.pt`
-- APEX-Tox checkpoint: **to be released** as `apex_tox.pt`
+- APEX-ACP checkpoint: [`apex_acp.pt`](https://huggingface.co/WBYPaul/APEX/resolve/main/apex_acp.pt)
+- APEX-Tox checkpoint: [`apex_tox.pt`](https://huggingface.co/WBYPaul/APEX/resolve/main/apex_tox.pt)
+
+The complete model repository is available at [WBYPaul/APEX](https://huggingface.co/WBYPaul/APEX).
 
 The pretrained ESM-C 600M weights must be obtained separately. Provide their
 location through `--esmc-checkpoint` or the `ESMC_CHECKPOINT` environment
