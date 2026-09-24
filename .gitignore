@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+outputs/
+*.log
+*.db
+*.sqlite*
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+checkpoints/
