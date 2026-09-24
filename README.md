@@ -96,6 +96,20 @@ Both commands accept `--device`, `--batch-size`, and `--threshold` options.
 Use `--device cpu` for CPU prediction; ESM-C 600M inference is substantially
 faster on a compatible GPU.
 
+## Demo
+
+A small example dataset is provided in [`demo/demo_peptides.csv`](demo/demo_peptides.csv)
+to verify the APEX prediction workflow. The demo is intended only to illustrate
+software usage and is not part of the model-development or evaluation datasets.
+
+Before running the demo, set the paths to the released APEX checkpoints and the
+ESM-C 600M checkpoint:
+
+```bash
+export APEX_ACP_CHECKPOINT=/path/to/apex_acp.pt
+export APEX_TOX_CHECKPOINT=/path/to/apex_tox.pt
+export ESMC_CHECKPOINT=/path/to/esmc_600m_weights.pth
+
 ## Python API
 
 The public task-specific model classes are:
