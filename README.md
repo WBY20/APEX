@@ -2,7 +2,7 @@
 
 **Joint activity-toxicity modelling for anticancer peptide discovery**
 
-APEX (Anticancer Peptide Evaluation and eXploration) is a sequence-based
+APEX (**A**nticancer **P**eptide **E**valuation and e**X**ploration) is a sequence-based
 protein-language-model framework for complementary prediction of anticancer
 activity and peptide toxicity. This repository provides prediction-only code
 for two independently fitted models:
